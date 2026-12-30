@@ -1,3 +1,3 @@
 ## Hello 👋
 
-My interests include medium/high freq. power electronics, control methods, numerical modelling, simulation, and techno-economic analysis. 
+My interests include medium/high frequency power electronics, solid-state transformers, advanced control methods, port-Hamiltonian modelling, numerical analysis, simulation, and techno-economic analyses. 
